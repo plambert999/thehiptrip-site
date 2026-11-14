@@ -312,6 +312,7 @@ section { padding: 96px 0; border-bottom: 1px solid rgba(239,230,210,0.08); }
   text-decoration: none;
   transition: border-color .15s, color .15s;
 }
+.socials a svg { width: 20px; height: 20px; display: block; }
 .socials a:hover { border-color: var(--red-bright); color: var(--red-bright); }
 
 form.contact-form { display: flex; flex-direction: column; gap: 14px; }
