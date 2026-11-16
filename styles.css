@@ -177,6 +177,12 @@ section { padding: 96px 0; border-bottom: 1px solid rgba(239,230,210,0.08); }
   letter-spacing: 0.04em;
   color: var(--cream);
 }
+.shows-group-note {
+  margin-left: 8px;
+  font-size: 0.55em;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+}
 
 .show-card {
   display: flex;
