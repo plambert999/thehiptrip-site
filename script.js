@@ -197,6 +197,7 @@
           '<div class="day">' + day + "</div>" +
           '<div class="month" data-lang="fr">' + monthFr + "</div>" +
           '<div class="month" data-lang="en">' + monthEn + "</div>" +
+          '<div class="year">' + d.getFullYear() + "</div>" +
         "</div>" +
         '<div class="show-info">' +
           '<div class="venue">' + esc(show.venue) + "</div>" +

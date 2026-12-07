@@ -213,6 +213,7 @@ section { padding: 96px 0; border-bottom: 1px solid rgba(239,230,210,0.08); }
 }
 .show-date .day { font-family: "Anton", sans-serif; font-size: 34px; line-height: 1; color: var(--red-bright); }
 .show-date .month { text-transform: uppercase; letter-spacing: 0.08em; font-size: 13px; color: var(--text-muted); }
+.show-date .year { letter-spacing: 0.08em; font-size: 12px; color: var(--text-muted); opacity: 0.8; }
 .show-info .venue { font-family: "Anton", sans-serif; font-size: 22px; letter-spacing: 0.02em; }
 .show-info .meta { color: var(--text-muted); font-size: 15px; margin-top: 4px; }
 .show-info .notes { color: var(--text-muted); font-size: 14px; margin-top: 4px; font-style: italic; }
