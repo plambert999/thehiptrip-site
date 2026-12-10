@@ -222,6 +222,8 @@ section { padding: 96px 0; border-bottom: 1px solid rgba(239,230,210,0.08); }
 .show-actions { text-align: right; white-space: nowrap; }
 .show-actions .price { font-family: "Anton", sans-serif; font-size: 18px; color: var(--cream); margin-bottom: 8px; }
 .show-actions .price-door { color: var(--text-muted); font-size: 13px; margin: -4px 0 8px; }
+/* Largeur fixe pour que tous les boutons des cartes aient la même taille */
+.show-actions .btn { width: 230px; padding-left: 12px; padding-right: 12px; text-align: center; }
 
 .empty-state {
   text-align: center;
@@ -399,7 +401,7 @@ html[lang="en"] span[data-lang="en"] { display: inline !important; }
   }
   .show-actions .price { grid-column: 1; margin-bottom: 0; }
   .show-actions .price-door { grid-column: 1; margin: 0; }
-  .show-actions .btn { grid-column: 2; grid-row: 1 / -1; }
+  .show-actions .btn { grid-column: 2; grid-row: 1 / -1; width: 180px; padding: 12px 8px; font-size: 13px; }
   .gallery { columns: 2 200px; }
   .hero { height: min(80vh, 70vw); min-height: 240px; }
 }
