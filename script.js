@@ -142,12 +142,7 @@
       .filter(function (s) { return new Date(s.date + "T23:59:59") >= today; })
       .sort(function (a, b) { return new Date(a.date) - new Date(b.date); });
 
-    // Un spectacle avec un ticketUrl est "en vente"; sans lien, billets bientôt.
-    const onSale = upcoming.filter(function (s) { return s.ticketUrl; });
-    const soon = upcoming.filter(function (s) { return !s.ticketUrl; });
-
-    fillGroup("showsOnSale", onSale);
-    fillGroup("showsSoon", soon);
+    fillGroup("showsOnSale", upcoming);
 
     const empty = document.getElementById("showsEmpty");
     empty.hidden = upcoming.length > 0;
@@ -175,7 +170,8 @@
     const ticketBtn = show.ticketUrl
       ? '<a class="btn btn-primary" href="' + esc(show.ticketUrl) + '" target="_blank" rel="noopener">' +
         '<span data-lang="fr">Acheter vos billets</span><span data-lang="en">Buy your tickets</span></a>'
-      : "";
+      : '<span class="btn btn-primary btn-soon">' +
+        '<span data-lang="fr">Billets à venir</span><span data-lang="en">Tickets coming soon</span></span>';
 
     const notesFr = show.notes && show.notes.fr ? '<div class="notes">' + esc(show.notes.fr) + "</div>" : "";
     const notesEn = show.notes && show.notes.en ? '<div class="notes">' + esc(show.notes.en) + "</div>" : "";

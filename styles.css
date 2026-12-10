@@ -149,6 +149,8 @@ nav.main-nav a:hover { opacity: 1; color: var(--red-bright); }
 .btn:hover { transform: translateY(-2px); }
 .btn-primary { background: var(--red); color: #fff; }
 .btn-primary:hover { background: var(--red-bright); }
+.btn-soon { cursor: default; }
+.btn-soon:hover { transform: none; background: var(--red); }
 .btn-outline { background: transparent; border: 2px solid var(--cream); color: var(--cream); }
 .btn-outline:hover { border-color: var(--red-bright); color: var(--red-bright); }
 
